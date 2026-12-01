@@ -1,8 +1,8 @@
-# Item name Price     Store          link                                                                                                                                                         Short description                  Photo                                                    saved as
-1 Toilet    $290      Home Depot     https://www.homedepot.com/p/Glacier-Bay-Power-Flush-12-in-Rough-In-2-Piece-1-28-GPF-Single-Flush-Elongated-Toilet-in-White-Seat-Included-N2450E-17/336961026 White, single flush, seat included white-glacier-bay-two-piece-toilets-n2450e-17-64_600.jpg white-glacier-bay-two-piece-toilets-n2450e-17-64_600.jpg
-2 TV        $1,297.99 Amazon         https://www.amazon.com/Samsung-75-Inch-Class-QN80H-Smart/dp/B0GP9N4KS2                                                                                       75 inch, 4k, smart tv              tv.jpg                                                   tv.jpg
-3 Figure     .jpg      .jpg
-4      .jpg      .jpg
+# Item name Price     Store          link                                                                                                                                                         Short description                  Photo         saved as
+1 Toilet    $290      Home Depot     https://www.homedepot.com/p/Glacier-Bay-Power-Flush-12-in-Rough-In-2-Piece-1-28-GPF-Single-Flush-Elongated-Toilet-in-White-Seat-Included-N2450E-17/336961026 White, single flush, seat included Toilet.jpg    Toilet.jpg
+2 TV        $1,297.99 Amazon         https://www.amazon.com/Samsung-75-Inch-Class-QN80H-Smart/dp/B0GP9N4KS2                                                                                       75 inch, 4k, smart tv              tv.jpg        tv.jpg
+3 Figure    $30.00    Voltron Store  https://store.voltron.com/products/voltron-40th-anniversary-classic-black-lion-by-playmates                                                                  Black lion toy, transforms         blackLion.jpg blackLion.jpg
+4 RDR2      $59.99.   Steam          https://store.steampowered.com/agecheck/app/1174180/                                                                                                         Video game set in the wild west    rdr2.jpg      rdr2.jpg
 5      .jpg      .jpg
 6      .jpg      .jpg
 7      .jpg      .jpg

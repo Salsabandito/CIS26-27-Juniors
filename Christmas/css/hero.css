@@ -1,0 +1,28 @@
+/*Box Model Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.hero{
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0 5rem;
+    text-align: center;
+    color:beige;
+    background-color:black;
+    background-image: 
+        linear-gradient(rgba(100, 0, 0, 0.35), rgba(0, 50, 0, 0.55)),
+        url('/Christmas/css/img/photos/header.jpg');
+    background-size: cover;
+    background-position: center;
+}

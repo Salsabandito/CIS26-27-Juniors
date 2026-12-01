@@ -1,0 +1,11 @@
+FROSTBITE COCOA BAR - guided walkthrough (zyBooks 4.7 and 4.8)
+
+Steps
+  1  Colors and text (given; review of 4.8 page colors and text styles)
+  2  Header and nav spacing (padding, one-side border, inline-block links)
+  3  Center the page (max-width + margin: auto)
+  4  Menu item boxes (border, padding, margin collapse, float, inline-block badge)
+  5  Specials table and visit callouts (td padding, border styles, centered coupon)
+  6  Phase 2 preview: box-sizing: border-box (uncomment and re-measure)
+
+Images are simple SVG drawings made for this project. The shop is fictional.

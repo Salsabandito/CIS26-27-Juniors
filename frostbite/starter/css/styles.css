@@ -1,0 +1,172 @@
+/* ==========================================================
+   Frostbite Cocoa Bar - styles.css (STARTER)
+   Guided walkthrough for zyBooks 4.7 (box model) and 4.8.
+   Each section is labeled with the walkthrough step that adds it.
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   STEP 1: COLORS AND TEXT (given in the starter, review of 4.8)
+   ---------------------------------------------------------- */
+:root {
+  --color-dark: #1d2b3a;      /* night sky */
+  --color-cocoa: #6d4c41;     /* hot chocolate */
+  --color-cream: #fdf6ec;     /* steamed milk */
+  --color-red: #b3262f;       /* candy cane */
+  --color-gold: #e9b44c;      /* warm light */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--color-dark);
+  background-color: var(--color-dark);
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+}
+
+h2 {
+  color: var(--color-cocoa);
+  font-variant: small-caps;
+  font-size: 2rem;
+}
+
+/* ----------------------------------------------------------
+   STEP 2: HEADER AND NAV SPACING
+   (We will write this together.)
+   ---------------------------------------------------------- */
+body {
+  margin: 0;
+}
+.site-header {
+  color: var(--color-cream);
+  padding: 40px 20px 30px; /*3 values: Top, sides, bottom*/
+  text-align: center;
+   border-bottom: 6px double var(--color-gold);
+}
+.site-header h1 {
+  margin: 0; /*remove the browsers defualt margin*/
+  font-size: 3rem;
+}
+
+.tagline {
+  font-size: .8rem;
+  margin: 10px 0 0; 
+  color: var(--color-gold)
+}
+.site-nav {
+  background-color: var(--color-cocoa);
+  padding: 15px;
+  text-align: center;
+}
+
+.site-nav a{
+   display: inline-block;
+   width: 110px;
+   padding:8px 0;
+   margin: 0 5px;
+   border: 2px solid var(--color-cream);
+   color: var(--color-cream);
+   text-decoration: none;
+}
+
+.site-nav a:hover {
+   background-color: var(--color-cream);
+   color: var(--color-cocoa);
+}
+/* ----------------------------------------------------------
+   STEP 3: CENTER THE PAGE
+   (We will write this together.)
+   ---------------------------------------------------------- */
+.page {
+  background-color: var(--color-cream);
+  max-width: 800px; /*the main section will never be wider than 800px*/
+  padding: 20px 40px;
+  margin: 30px auto; /*30 px top/bottom, auto left/right (centers)*/
+}
+
+/* ----------------------------------------------------------
+   STEP 4: MENU ITEM BOXES
+   (We will write this together.)
+   ---------------------------------------------------------- */
+   .menu-item {
+    min-height: 120px;                    /*Tall enough to hold the floated photo*/
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid var(--color-cocoa);
+    background-color: white;
+   }
+  .menu-photo {
+    float: left;
+    width: 120px;
+    height: 120px;
+    margin-right: 20px;
+  }
+  .menu-item h3 {
+    margin: 0 0 5px;
+    color: var(--color-red)
+  }
+  .price {
+    margin: 0;
+    font-weight: bold;
+    color: var(--color-cocoa);
+  }
+  .badge {
+    display: inline-block;       /*a span ignores width until you add this property*/
+    width: 90 px;
+    padding: 2px 0;
+    margin-left: 8px;
+    font-family: Arial, sans-serif;
+    font-size: .75rem;
+    text-align: center;
+    color: white;
+    background-color: var(--color-red);
+  }
+
+/* ----------------------------------------------------------
+   STEP 5: SPECIALS TABLE AND VISIT CALLOUTS
+   (We will write this together.)
+   ---------------------------------------------------------- */
+    table {
+      width: 100%;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: left;
+      border-bottom: 1px solid var(--color-cocoa);
+    }
+    th {
+      color: var(--color-cream);
+      background-color: var(--color-cocoa);
+    }
+    .callout {
+      padding: 10px 15px;
+      border: 8px solid var(--color-gold);
+      background-color: white;
+      margin: 20px 0;
+    }
+    .coupon {
+      width: 60%;
+      margin: 25px auto;
+      padding: 20px; 
+      border: 3px dashed var(--color-red);
+      text-align: center;
+      font-weight: bold;
+    }
+    .site-footer {
+      padding: 20px;
+      text-align: center;
+      color: var(--color-cream);
+    }
+/* ----------------------------------------------------------
+   STEP 6: PHASE 2 PREVIEW - BOX-SIZING
+   (We will write this together.)
+   ---------------------------------------------------------- */
+   *{
+    box-sizing: border-box;
+    overflow: clip;
+   }

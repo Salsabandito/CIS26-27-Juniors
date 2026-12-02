@@ -24,11 +24,33 @@ img {
     gap: 0.5rem;
     padding: 0 5rem;
     text-align: center;
-    color:beige;
+    color: rgb(206, 105, 105);
     background-color:black;
     background-image: 
         linear-gradient(rgba(100, 0, 0, 0.35), rgba(0, 50, 0, 0.55)),
-        url('/Christmas/css/img/photos/header.jpg');
+        url('..//css/img/photos/header.jpg');
     background-size: cover;
     background-position: center;
+}
+
+nav{    
+     background-color: var(--dark2);
+    
+}
+nav a{ 
+    color: #dec90c;
+   display: inline-block;
+   width: 110px;
+    padding:8px 0;
+   margin: 0 5px;
+   text-decoration: none;
+}
+
+nav a:hover{ 
+    color: var(--light2);   
+    font-weight:bold
+}
+li{
+    background-color:var(--dark);
+    text-align: center;
 }

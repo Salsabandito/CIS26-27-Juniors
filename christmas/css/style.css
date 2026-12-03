@@ -34,12 +34,13 @@ img {
 }
 
 nav{    
+    display:flex;
+    justify-content: center;
      background-color: var(--dark2);
     
 }
 nav a{ 
     color: #dec90c;
-   display: inline-block;
    width: 110px;
     padding:8px 0;
    margin: 0 5px;
@@ -53,4 +54,8 @@ nav a:hover{
 li{
     background-color:var(--dark);
     text-align: center;
+}
+#track a{
+    color: var(--hightlight);
+    background-color: var(--light);
 }

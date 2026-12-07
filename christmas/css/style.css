@@ -33,9 +33,10 @@ img {
     background-position: center;
 }
 
-nav{    
+nav{   
     display:flex;
     justify-content: center;
+    flex-grow: 2;
      background-color: var(--dark2);
     
 }
@@ -51,11 +52,6 @@ nav a:hover{
     color: var(--light2);   
     font-weight:bold
 }
-li{
-    background-color:var(--dark);
-    text-align: center;
-}
-#track a{
-    color: var(--hightlight);
-    background-color: var(--light);
-}
+
+/*.card-body{ display: flex; flex-direction: column; }
+.button { margin-top: auto;}*/

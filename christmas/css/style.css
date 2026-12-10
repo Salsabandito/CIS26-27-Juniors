@@ -49,7 +49,7 @@ nav{
     z-inex:10;
     display: flex;
     display:flex;
-    justify-content: center;
+    justify-content: space-evenly;
     flex-grow: 2;
      background-color: var(--dark2);
     
@@ -109,8 +109,8 @@ Add a gradient overlay to make text more readable
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 2rem;
-    max-width: 1100px;
-    margin: 10px 10px;
+    max-width: 1400px;
+    margin: 10px 20px;
 }
 .card {
     align-items: center;
@@ -208,6 +208,16 @@ Add a gradient overlay to make text more readable
 .site-footer a:hover{
     color:var(--light2);
     transition: color 0.5s;
+}
+img{
+    display:inline-block;
+}
+.copyright a{
+    background-color:antiquewhite;
+    color:#605a5a;
+}
+.copyright a:hover{
+    color: darkblue;
 }
 /*------------------------------------------------------------------------------------
     Media Queries - Phones, tablets, and desktops

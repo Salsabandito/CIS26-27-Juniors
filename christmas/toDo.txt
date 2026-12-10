@@ -1,0 +1,5 @@
+image resizing
+fix nav on item pages
+item page CSS 
+Media queries
+Final touches

@@ -20,11 +20,14 @@
     <p class="tagline">Wishlight Project</p>
     </header>
     <nav>
-        <a href="index.html">Home</a>
-           <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
-            <a href="#wishlist">My Wishlist</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#wishlist">My Wishlist</a></li>
+            </ul>
+            <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
     </nav>
-    <div class="card-grid">
+    <div class="card-grid" id="wishlist">
         <article class="card">
             <img src="/christmas/css/img/items/couch.jpg" alt="An image of a long, black, bumper chaise sectional couch, with a fine ribbed design in the fabric. Comes with pillows with the same design." width="400" height="300">
             <div class="card-body">
@@ -126,5 +129,6 @@
         </div>
         <p class="copyright">&copy; 2026 Zachary Tebo, Computer &amp; Information Science, <a href="http://www.sllboces.org" target="_blank" rel="St. Lawrence Lewis BOCES">St. Lawrence Lewis BOCES</a></p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

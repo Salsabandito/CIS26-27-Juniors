@@ -9,9 +9,12 @@
 <body>
     <!-- ========================= NAVIGATION =======================-->
     <nav>
-            <a href="index.html">Home</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#wishlist">My Wishlist</a></li>
+            </ul>
             <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
-            <a href="#wishlist">My Wishlist</a>
     </nav>
      <!-- ========================= SMALL HERO HEADER =======================-->
      <header class="hero hero-small">
@@ -22,7 +25,7 @@
      <!-- ========================= ITEM DETAILS =======================-->
         <main class="item-details">
             <div class="item-image">
-                <img src="/christmas/css/img/items/tv.jpeg" alt="An image of a smart flatscreen tv, vibrant colors being shown on it." transform: scale(0.1); transform-origin: top left;>
+                <img src="/christmas/css/img/items/tv.jpeg" alt="An image of a smart flatscreen tv, vibrant colors being shown on it." width="512" height="341">
             </div>
             <div class="item-info">
                 <h2>Flatscreen TV</h2>

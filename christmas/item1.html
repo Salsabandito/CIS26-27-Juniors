@@ -9,9 +9,12 @@
 <body>
     <!-- ========================= NAVIGATION =======================-->
     <nav>
-        <a href="index.html">Home</a>
-           <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
-            <a href="#wishlist">My Wishlist</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#wishlist">My Wishlist</a></li>
+            </ul>
+            <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
     </nav>
      <!-- ========================= SMALL HERO HEADER =======================-->
      <header class="hero hero-small">
@@ -39,7 +42,6 @@
                     <a href="index.html#wishlist" class="back-link">Back to My Wishlist</a>
                 </div>
             </div>
-
     <!-- ========================= FOOTER =======================-->
     <footer class="site-footer">
         <div class="footer-columns">

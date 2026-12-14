@@ -42,6 +42,7 @@ Turn santa link into a button
 position: sticky; top: 0; z-index: 10;
 ------------------------------------------------------------------------------------*/
 nav{   
+    list-style-type: none;
     position: fixed;
     top:0;
     left:0;
@@ -72,6 +73,11 @@ nav a:hover{
     background-color: rgb(128, 11, 11);
     color:rgb(88, 125, 88);
     border-radius: 20%;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    margin:10px;
 }
 /*------------------------------------------------------------------------------------
 HERO Image
@@ -185,6 +191,7 @@ Add a gradient overlay to make text more readable
     Two-column grid: photo on one side,
     details about the item on the other.
 ------------------------------------------------------------------------------------*/    
+
 /*------------------------------------------------------------------------------------
     FLEXBOX + GRID - Footer
     .site-folder
@@ -222,3 +229,54 @@ img{
 /*------------------------------------------------------------------------------------
     Media Queries - Phones, tablets, and desktops
 ------------------------------------------------------------------------------------*/ 
+    @media (max-width: 760px){
+    .site-nav{
+    padding: 0.75rem 1rem;
+    }
+    .item-detail{
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 1.5rem 1rem;
+        padding: 1.5rem;
+    }
+    .footer-column{
+        grid-template-columns: 1fr 1fr;
+    }
+    .footer-columns > img{
+        width: 80px;
+    } 
+    .footer-links{
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+    .graphic-strip img{
+        width: 80px;
+        height: 80px;
+    }
+    .js .menu-toggle{
+        display: block;
+        padding: 0.45re, 1rem;
+        border: 2px solid var(--light);
+        border-radius: 6px;
+        background: transparent;
+        color: var(--light);
+        font-family: var(--font-body);
+        font-size: 1rem;
+        cursor: pointer;
+    }
+    .js .nav-links{
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding-bottom: 0.5rem;
+    }
+
+    .js .nav-links.open{
+        display: flex;
+    }
+
+    .js .navlinks .tracker{
+        text-align: center;
+    }
+}

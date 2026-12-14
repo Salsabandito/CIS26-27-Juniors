@@ -8,10 +8,13 @@
 </head>
 <body>
     <!-- ========================= NAVIGATION =======================-->
-     <nav>
-        <a href="index.html">Home</a>
-        <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
-        <a href="#wishlist">My Wishlist</a>
+    <nav>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#wishlist">My Wishlist</a></li>
+            </ul>
+            <a class="tracker"href="https://santatracker.google.com/" target="_blank">Santa Tracker</a>
     </nav>
      <!-- ========================= SMALL HERO HEADER =======================-->
      <header class="hero hero-small">
@@ -22,7 +25,7 @@
      <!-- ========================= ITEM DETAILS =======================-->
         <main class="item-details">
             <div class="item-image">
-                <img src="/christmas/css/img/items/car.jpg" alt="Gray SUV, from carmax" transform: scale()>
+                <img src="/christmas/css/img/items/car.jpg" alt="Gray SUV, from carmax" width="600" height="525">
             </div>
             <div class="item-info">
                 <h2>SUV</h2>

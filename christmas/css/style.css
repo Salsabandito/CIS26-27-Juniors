@@ -74,7 +74,7 @@ nav a:hover{
     color:rgb(88, 125, 88);
     border-radius: 20%;
 }
-ul{
+nav ul{
     display: flex;
     list-style-type: none;
     margin:10px;
@@ -191,7 +191,31 @@ Add a gradient overlay to make text more readable
     Two-column grid: photo on one side,
     details about the item on the other.
 ------------------------------------------------------------------------------------*/    
+.item-info{
+    display:grid;
+    justify-content: space-evenly;
+    background-color: rgb(241, 238, 225);
+    grid-template-columns:  1fr 1fr 1fr;
+    padding:0 400px;
+    border-color: var(--light);
+    margin: 0 250px 50px;
+}
 
+.item-image img{
+    display:block;
+    background:#6D2318;
+    margin: 10px auto;
+}
+
+.price{
+    grid-column-start: 2;
+}
+.description{
+    grid-column-start: 1;
+}
+.item-actions{
+    grid-column-start: 3;
+}
 /*------------------------------------------------------------------------------------
     FLEXBOX + GRID - Footer
     .site-folder
@@ -234,6 +258,7 @@ img{
     padding: 0.75rem 1rem;
     }
     .item-detail{
+        display: grid;
         grid-template-columns: 1fr;
         gap: 1.5rem;
         margin: 1.5rem 1rem;

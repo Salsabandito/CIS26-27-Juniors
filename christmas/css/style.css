@@ -48,7 +48,6 @@ nav{
     left:0;
     right:0;
     z-index:10;
-    display: flex;
     display:flex;
     justify-content: space-evenly;
     flex-grow: 2;
@@ -191,14 +190,21 @@ Add a gradient overlay to make text more readable
     Two-column grid: photo on one side,
     details about the item on the other.
 ------------------------------------------------------------------------------------*/    
-.item-info{
-    display:grid;
+.item-details{
+    display: grid;
     justify-content: space-evenly;
     background-color: rgb(241, 238, 225);
-    grid-template-columns:  1fr 1fr 1fr;
-    padding:0 400px;
+    grid-template-columns:  1fr 1fr;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.item-info {
+    font-size: large;
+    padding:0 40px;
     border-color: var(--light);
-    margin: 0 250px 50px;
+    margin: 0 auto 50px;
+    width: 90%;
 }
 
 .item-image img{
@@ -207,14 +213,29 @@ Add a gradient overlay to make text more readable
     margin: 10px auto;
 }
 
-.price{
-    grid-column-start: 2;
+
+.item-features ul li{
+    margin: 50px 0;
+    text-align: center;
+    list-style:none;
 }
-.description{
-    grid-column-start: 1;
+.item-features{
+    font-size:xx-large;
+    text-align: center;
+    padding:250px 0;
+
 }
 .item-actions{
-    grid-column-start: 3;
+    margin:10px 10;
+    text-decoration: none;
+}
+.back-link{
+  text-decoration: none;
+  color: var(--dark2);
+ }
+.back-link hover{
+    color: var(--light2);
+     transition: color 0.5s;
 }
 /*------------------------------------------------------------------------------------
     FLEXBOX + GRID - Footer
@@ -238,7 +259,7 @@ Add a gradient overlay to make text more readable
 }
 .site-footer a:hover{
     color:var(--light2);
-    transition: color 0.5s;
+    transition: background 0.5s;
 }
 img{
     display:inline-block;
